@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>РОДЕО – различният курс | Шофьорски курсове кат. B</title>
+  <style>
+    :root {
+      --navy: #0e243e;
+      --navy-2: #17375e;
+      --gold: #d4a238;
+      --bg: #f6f7f9;
+      --text: #1c2430;
+      --muted: #556173;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, var(--navy), var(--navy-2));
+      color: var(--white);
+      padding: 56px 20px;
+      text-align: center;
+      border-bottom: 5px solid var(--gold);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 12px; }
+    .lead { max-width: 720px; margin: 0 auto 28px; font-size: 1.15rem; opacity: 0.96; }
+    .cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 13px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      border: 0;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .btn-gold { background: var(--gold); color: var(--navy); }
+    .btn-outline { border: 2px solid var(--white); color: var(--white); }
+
+    main { max-width: 1020px; margin: 0 auto; padding: 40px 20px; display: grid; gap: 28px; }
+    section.panel {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 8px 24px rgba(14, 36, 62, 0.06);
+      border-top: 4px solid var(--navy);
+    }
+    h2 { color: var(--navy); font-size: 1.45rem; margin-bottom: 14px; }
+    p + p { margin-top: 10px; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 8px 24px rgba(14, 36, 62, 0.06);
+      border-top: 4px solid var(--gold);
+    }
+    .card h3 { color: var(--navy); font-size: 1.15rem; margin-bottom: 8px; }
+
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .gallery img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 2px solid #e5ebf2;
+      background: #eef2f6;
+    }
+
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 12px; }
+    .step {
+      background: var(--bg);
+      border-radius: 10px;
+      padding: 16px;
+      border-left: 4px solid var(--gold);
+    }
+    .step strong { display: block; color: var(--navy); margin-bottom: 6px; }
+
+    ul.clean { padding-left: 20px; }
+    ul.clean li { margin-bottom: 8px; }
+    .note { color: var(--muted); font-size: 0.92rem; margin-top: 10px; }
+
+    label { display: block; font-weight: 600; margin-top: 12px; margin-bottom: 6px; }
+    input, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #cfd7e3;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    .form-box button { margin-top: 18px; }
+
+    .social-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 10px; }
+    .social-link {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 8px;
+      background: var(--navy);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .social-link:hover { background: var(--navy-2); }
+
+    footer {
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+      padding: 26px 16px;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">Ръчна скоростна кутия • Категория B</div>
+    <h1>РОДЕО – различният курс</h1>
+    <p class="lead">
+      Нямате книжка, но ви трябва? Страхувате се да започнете курса?
+      <strong>Щом сме двама, страшно няма!</strong>
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="tel:0889821682">Обади се: 0889 821 682</a>
+      <a class="btn btn-outline" href="#zapisvane">Запиши се за курс</a>
+      <a class="btn btn-outline" href="#dokumenti">Документи</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel" id="filosofiya">
+      <h2>30 години опит зад волана – шофьори с умения, не просто документ</h2>
+      <p>
+        Зад <strong>РОДЕО – различният курс</strong> стои <strong>30-годишният опит на Митко Трайков</strong>
+        и стотици курсисти, преминали през обучението и днес уверени на пътя. Нашата цел никога не е
+        била просто да „мине“ курс за формална книжка, а да изградим мислещи, спокойни и отговорни
+        водачи, които умеят да четат трафика и да реагират без паника.
+      </p>
+      <p>
+        Затова обучаваме на <strong>ръчна скоростна кутия</strong> – най-добрата школа за всеки млад
+        шофьор, която дава реално усещане за автомобила и пълна свобода да караш всяка кола.
+      </p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3>Ръчни скорости като база</h3>
+        <p>Пълен контрол, усет към съединителя и навици, които остават за цял живот.</p>
+      </article>
+      <article class="card">
+        <h3>Спокойно темпо</h3>
+        <p>Обясняваме ясно и търпеливо – от първото потегляне до натоварения градски трафик.</p>
+      </article>
+      <article class="card">
+        <h3>Директен контакт</h3>
+        <p>Без кол центрове – уговаряте графика директно на <strong>0889 821 682</strong>.</p>
+      </article>
+    </section>
+
+    <section class="panel" id="galeriya">
+      <h2>Галерия</h2>
+      <div class="gallery">
+        <img src="14241.jpg" alt="Митко Трайков до учебния автомобил РОДЕО" />
+        <img src="14242.jpg" alt="Инструкторът зад волана на учебния автомобил" />
+        <img src="14252.jpg" alt="Кръгъл бадж РОДЕО – различният курс" />
+        <img src="14247.jpg" alt="Банер за корица РОДЕО – различният курс" />
+      </div>
+      <p class="note">
+        Постави файловете с изображения в същата папка като <code>index.html</code> (или ги качи в същото хранилище при публикуване).
+      </p>
+    </section>
+
+    <section class="panel" id="kak-proticha">
+      <h2>Как протича курсът (по нормативните изисквания – Наредба № 37)</h2>
+      <p>
+        Обучението за категория B преминава през регламентирани етапи съгласно действащите правила:
+      </p>
+      <div class="steps">
+        <div class="step">
+          <strong>1. Теоретично обучение</strong>
+          Правила за движение, знаци, предимство и пътна безопасност.
+        </div>
+        <div class="step">
+          <strong>2. Практическо кормуване</strong>
+          Законовият минимум е <strong>31 учебни часа</strong> (по 50 минути) – при нужда се добавят допълнителни часове.
+        </div>
+        <div class="step">
+          <strong>3. Теоретичен изпит</strong>
+          Проверка на знанията по листовки в изпитен кабинет.
+        </div>
+        <div class="step">
+          <strong>4. Практически изпит</strong>
+          Изпит по кормуване в реална пътна обстановка след успешно положена теория.
+        </div>
+      </div>
+      <p class="note">
+        Забележка: конкретните графици, възрастови прагове за явяване и евентуални актуализации по Наредба № 37 се уточняват при записване.
+      </p>
+    </section>
+
+    <section class="panel" id="dokumenti">
+      <h2>Документи за записване</h2>
+      <ul class="clean">
+        <li>Лична карта (за справка и копие при регистрация);</li>
+        <li>Копие от свидетелство за завършено образование (по изискване за категорията);</li>
+        <li>Снимка за документи / профил според актуалния ред;</li>
+        <li>Медицинско свидетелство за физическа годност (категория B);</li>
+        <li>Удостоверение за преминато обучение по първа долекарска помощ (БЧК) – преди/при явяване на изпит.</li>
+      </ul>
+      <p class="note">
+        Преди да подготвиш оригиналите, потвърди на <strong>0889 821 682</strong> кои документи се носят в деня на записването.
+      </p>
+    </section>
+
+    <section class="panel" id="zapisvane">
+      <h2>Запитване за записване</h2>
+      <form class="form-box" onsubmit="sendInquiry(event)">
+        <label for="name">Име</label>
+        <input id="name" name="name" required placeholder="Вашето име" />
+
+        <label for="phone">Телефон за връзка</label>
+        <input id="phone" name="phone" required placeholder="088..." />
+
+        <label for="note">Кога ви е удобно да започнете?</label>
+        <textarea id="note" name="note" rows="3" placeholder="Пример: сутрин след 9:00 или след работа"></textarea>
+
+        <button class="btn btn-gold" type="submit">Изпрати запитване</button>
+      </form>
+    </section>
+
+    <section class="panel" id="socialni-mreji">
+      <h2>Следвайте ни в социалните мрежи</h2>
+      <div class="social-row">
+        <a class="social-link" href="https://www.facebook.com/share/19jPLPRj42/" target="_blank" rel="noopener">Facebook</a>
+        <a class="social-link" href="https://www.instagram.com/rodeo.mitko.traykov/" target="_blank" rel="noopener">Instagram</a>
+        <a class="social-link" href="https://www.tiktok.com/@rodeo.mitko.traykov?_r=1&_t=ZN-9CVOkBgAHL0" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    РОДЕО – различният курс • Инструктор: Митко Трайков • Тел. 0889 821 682
+  </footer>
+
+  <script>
+    function sendInquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const note = document.getElementById("note").value.trim();
+      const body = encodeURIComponent(`Име: ${name}\nТелефон: ${phone}\nБележка: ${note}`);
+      window.location.href = `mailto:?subject=${encodeURIComponent("Запитване за курс РОДЕО")}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
